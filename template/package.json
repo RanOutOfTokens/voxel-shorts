@@ -1,0 +1,13 @@
+{
+  "name": "voxel-film",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "audio": "python audio/make_mix.py",
+    "stills": "node render.js snap 1.4 6.4 10.4 14.4 20",
+    "check": "node qa/timing.js",
+    "load": "node qa/load.js",
+    "render": "node render.js"
+  },
+  "dependencies": { "puppeteer-core": "^24.0.0" }
+}

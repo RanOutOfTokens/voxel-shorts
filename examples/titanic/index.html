@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Ice Cube Tray</title>
+<style>
+  @font-face { font-family: "Inter Tight"; src: url("../../template/fonts/InterTight.woff2") format("woff2"); font-weight: 100 900; }
+  html, body { margin: 0; background: #111; overflow: hidden; font-family: system-ui, sans-serif; }
+  /* the canvas keeps its fixed size (1080x1920); the page only scales it to fit when you open it in a browser */
+  canvas { display: block; height: 100vh; width: 56.25vh; max-width: 100vw; max-height: 177.78vw; margin: auto; }
+  #bar { position: fixed; left: 0; right: 0; bottom: 0; display: none; align-items: center; gap: 12px; padding: 10px 16px;
+         background: rgba(0,0,0,.65); color: #fff; font-size: 14px; }
+  #bar input { flex: 1; }
+  #bar button { background: #fff; color: #000; border: 0; border-radius: 6px; padding: 6px 14px; font-weight: 600; cursor: pointer; }
+</style>
+</head>
+<body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<!-- this example runs on the engine in ../../template/ (vendor, core, post, voxel, player, fonts); build.js, film.js, words.js and audio/ are its own -->
+<!-- preview player (only when you open this page yourself; the renderer never sees it) -->
+<div id="bar"><button id="pp">Play</button><input id="seek" type="range" min="0" max="1000" value="0"><span id="tc">0.00</span></div>
+<script src="../../template/vendor/three.js"></script>
+<script src="words.js"></script>
+<script src="../../template/core.js"></script>
+<script src="../../template/post.js"></script>
+<script src="../../template/voxel.js"></script>
+<script src="build.js"></script>
+<script src="film.js"></script>
+<script src="../../template/player.js"></script>
+</body>
+</html>
